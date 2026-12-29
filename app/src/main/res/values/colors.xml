@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="unifiles_navy">#FF0D1B2A</color>
+    <color name="unifiles_navy_surface">#FF132238</color>
+    <color name="unifiles_electric_blue">#FF2563EB</color>
+    <color name="unifiles_silver">#FFCBD5E1</color>
+    <color name="unifiles_charcoal">#FF111827</color>
+    <color name="unifiles_off_white">#FFF8F9FA</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

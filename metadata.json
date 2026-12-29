@@ -1,0 +1,6 @@
+{
+  "name": "UniFiles",
+  "description": "One App. Every File. All-in-one Android file manager, universal viewer, Office & PDF workspace, scanner, encrypted vault, and AI document assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
