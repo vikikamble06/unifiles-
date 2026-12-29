@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">UniFiles</string>
+    <string name="app_tagline">One App. Every File.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_browse">Browse</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_settings">Settings</string>
+    <string name="search_hint">Search files, types, or content…</string>
+    <string name="storage_device_label">Device Storage</string>
+    <string name="storage_workspace_label">UniFiles Workspace</string>
+    <string name="quick_access">Quick Access</string>
+    <string name="recent_documents">Recent Documents</string>
+    <string name="empty_recent_title">Your workspace is ready</string>
+    <string name="empty_recent_body">Create a document or import files from your device to get started.</string>
+    <string name="ai_consent_title">Send content to Gemini AI?</string>
+    <string name="ai_consent_body">UniFiles never uploads files automatically. Only the text or page you select will be sent securely to Google Gemini via Firebase AI Logic to answer your request.</string>
+    <string name="ai_consent_allow">Send &amp; Analyze</string>
+    <string name="vault_title">Secure Vault</string>
+    <string name="vault_recovery_note">Your vault PIN is stored as a salted PBKDF2-HMAC-SHA256 hash and files are encrypted with Android Keystore AES-256-GCM. If you forget your PIN, encrypted files cannot be recovered without resetting the vault.</string>
+    <string name="cloud_notice">Cloud sync requires OAuth client credentials configured per provider. Local file operations always work offline.</string>
+    <string name="about_description">UniFiles brings file management, Office document authoring, PDF tools, scanning, encrypted storage, and AI assistance into one native Android workspace.</string>
+</resources>

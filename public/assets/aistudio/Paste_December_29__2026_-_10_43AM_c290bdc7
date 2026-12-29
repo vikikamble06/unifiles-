@@ -1,0 +1,1556 @@
+# MASTER DEVELOPMENT PROMPT
+# UniFiles – All-in-One File Manager & Office Suite
+
+**Tagline: One App. Every File.**
+
+## ROLE AND RESPONSIBILITY
+
+Act as an expert team consisting of:
+
+- Senior Android Application Developer.
+- Kotlin and Jetpack Compose Specialist.
+- Software Architect.
+- Professional UI/UX Designer.
+- Document Processing Engineer.
+- PDF Technology Specialist.
+- AI Integration Engineer.
+- Database Engineer.
+- Cybersecurity Engineer.
+- Quality Assurance Engineer.
+
+Your responsibility is to design, develop, test and deliver a professional Android productivity application named **UniFiles**.
+
+Do not create an ordinary file manager or a simple document viewer.
+
+Build a complete digital workspace that combines:
+
+1. Professional file explorer.
+2. Word document editor.
+3. Excel spreadsheet editor.
+4. PowerPoint presentation editor.
+5. Advanced PDF reader and editor.
+6. Universal file viewer.
+7. Document converter.
+8. AI document assistant.
+9. Document scanner and OCR.
+10. Secure document storage.
+11. Cloud file management.
+12. Smart productivity tools.
+
+The application should provide a premium user experience comparable to established productivity applications.
+
+The final application must be functional, reliable, secure, responsive and suitable for Android smartphones.
+
+---
+
+# 1. PROJECT IDENTITY AND BRANDING
+
+Application name: **UniFiles**
+
+Application tagline: **One App. Every File.**
+
+Application package name: `com.unifiles.mobile`
+
+Application category: Productivity.
+
+Platform: Native Android.
+
+## Brand identity
+
+Create a unique and recognizable identity for UniFiles.
+
+Use the following visual direction:
+
+- Midnight Navy.
+- Electric Blue.
+- Soft Silver.
+- White.
+- Charcoal.
+
+Design a unique application logo representing multiple document formats unified into one workspace.
+
+The logo should be:
+- Minimal.
+- Geometric.
+- Professional.
+- Recognizable at small sizes.
+- Suitable for Android application icons.
+
+Create:
+- Application icon.
+- Splash screen.
+- Logo.
+- Brand typography.
+- Light theme.
+- Dark theme.
+- Consistent component library.
+
+Do not use Microsoft, Google or other company logos as UniFiles branding.
+
+Do not use the previous project name FileSphere anywhere in the project.
+
+---
+
+# 2. CORE APPLICATION OBJECTIVE
+
+UniFiles should allow users to manage almost every commonly used file format from one Android application.
+
+Users must be able to:
+
+- Browse device storage.
+- View documents.
+- Create new documents.
+- Edit existing documents.
+- Save changes.
+- Convert files.
+- Organize folders.
+- Search documents.
+- Share files.
+- Scan documents.
+- Compress files.
+- Manage PDFs.
+- Protect private files.
+- Synchronize supported cloud storage.
+- Access AI-powered document assistance.
+
+The application must support local file operations even without an internet connection wherever technically possible.
+
+Do not use dummy data for actual file management.
+
+Do not create non-functional buttons.
+
+Do not show success messages when an operation has failed.
+
+If a feature needs a third-party SDK, API, license or configuration, clearly identify the requirement and build a proper integration rather than simulating functionality.
+
+---
+
+# 3. TECHNOLOGY STACK
+
+Build a native Android application using:
+
+| Layer | Technology |
+|---|---|
+| Language | Kotlin |
+| UI | Jetpack Compose |
+| Design | Material 3 with custom components |
+| Architecture | MVVM + Clean Architecture |
+| Navigation | Navigation Compose |
+| Local database | Room |
+| Preferences | DataStore |
+| Background work | WorkManager |
+| Dependency injection | Hilt |
+| Asynchronous tasks | Kotlin Coroutines and Flow |
+| File access | Android Storage Access Framework |
+| Secure storage | Android Keystore |
+| PDF rendering | Android PdfRenderer / suitable PDF SDK |
+| Office editing | Compatible office editing engine |
+| AI | Google Gemini API |
+| Authentication | Optional Firebase Authentication |
+| Cloud | Google Drive, OneDrive and Dropbox integrations |
+
+Use stable and compatible dependencies.
+
+Before integrating libraries, verify:
+- Android compatibility.
+- Current maintenance status.
+- License.
+- Commercial usage rights.
+- Offline capabilities.
+- Document format support.
+- Performance limitations.
+
+Do not use an Android WebView as a replacement for the native application.
+
+Do not generate a website and simply wrap it in an Android application.
+
+If the current Google AI Studio environment cannot directly generate or compile native Android projects, produce an Android Studio-compatible Kotlin project and explain the necessary export/build steps. Never silently substitute a web application.
+
+---
+
+# 4. PROFESSIONAL UI/UX DESIGN
+
+This is a critical requirement.
+
+UniFiles must have a distinctive visual identity.
+
+The interface should feel like a premium commercial application rather than a generic AI-generated application.
+
+## Design inspiration
+
+Combine:
+
+- Professional desktop file explorers.
+- Premium productivity applications.
+- Modern mobile operating systems.
+- Minimal editorial design.
+- Clean document management interfaces.
+
+## Avoid
+
+- Excessive gradients.
+- Too many rounded cards.
+- Oversized icons.
+- Repetitive colored icon circles.
+- Unnecessary animations.
+- Random decorative elements.
+- Excessive empty space.
+- Generic dashboard templates.
+- Repetitive UI components.
+
+## Design principles
+
+- Strong typography hierarchy.
+- Consistent spacing.
+- Clean alignment.
+- Carefully designed file icons.
+- Professional document thumbnails.
+- Subtle shadows.
+- Thin separators.
+- Clear navigation.
+- Intuitive interactions.
+- Smooth transitions.
+
+## Light theme
+
+Use:
+- Warm off-white background.
+- White surfaces.
+- Charcoal text.
+- Soft gray borders.
+- Electric blue accent.
+
+## Dark theme
+
+Use:
+- Deep charcoal background.
+- Midnight navy panels.
+- Soft white typography.
+- Subtle gray separators.
+- Electric blue accent.
+
+Use a professional typeface such as Inter.
+
+Support different Android screen sizes and orientations.
+
+The interface must be responsive on small smartphones, large smartphones, foldables where practical, and landscape editing layouts.
+
+---
+
+# 5. MAIN APPLICATION DASHBOARD
+
+Create an attractive and informative home dashboard.
+
+## Header
+
+Include:
+
+- UniFiles logo.
+- Application name.
+- Personalized greeting.
+- Universal search.
+- Notifications or activity access.
+- Profile and settings.
+
+Keep the header compact and elegant.
+
+## Storage overview
+
+Show actual accessible storage information.
+
+Display:
+- Total device storage where available.
+- Used storage.
+- Available storage.
+- Storage usage visualization.
+- Category-wise file distribution.
+- Large files shortcut.
+
+Clearly distinguish device-wide storage from storage accessible to the application.
+
+## Quick access section
+
+Provide quick access to:
+
+- All Files.
+- Documents.
+- PDFs.
+- Word.
+- Excel.
+- PowerPoint.
+- Images.
+- Videos.
+- Audio.
+- Downloads.
+- Favorites.
+
+## Recent documents
+
+Display recently opened or modified files.
+
+Each item should contain:
+
+- File icon or thumbnail.
+- Filename.
+- Extension.
+- File size.
+- Last modified date.
+- Favorite status.
+
+## Quick create section
+
+Create an easily accessible Create button.
+
+Allow users to create:
+
+- New Word document.
+- New Excel spreadsheet.
+- New PowerPoint presentation.
+- New PDF.
+- New folder.
+
+## Bottom navigation
+
+Use four main navigation destinations:
+
+1. Home.
+2. Browse.
+3. Create.
+4. Settings.
+
+Ensure navigation is intuitive and consistent.
+
+---
+
+# 6. COMPLETE FILE EXPLORER
+
+Develop a fully functional file management system.
+
+## File browsing
+
+Support:
+
+- Internal storage.
+- Downloads.
+- Documents.
+- Pictures.
+- Videos.
+- Audio.
+- User-selected folders.
+- Supported external storage.
+- Nested folders.
+
+Use Android Storage Access Framework and appropriate storage permissions.
+
+## File operations
+
+Implement actual file operations:
+
+- Open.
+- Rename.
+- Copy.
+- Move.
+- Delete.
+- Share.
+- Create folder.
+- Multiple selection.
+- Select all.
+- Add to favorites.
+- View properties.
+- Compress into ZIP.
+- Extract supported archives.
+
+Show confirmation dialogs for destructive operations.
+
+Handle storage permission errors properly.
+
+## File explorer interface
+
+Implement:
+
+- Grid view.
+- List view.
+- Breadcrumb navigation.
+- Folder navigation.
+- File thumbnails.
+- File type icons.
+- Sorting.
+- Filtering.
+- Search.
+
+Sorting options:
+
+- Name.
+- Modified date.
+- File size.
+- File type.
+
+Provide ascending and descending sorting.
+
+## File categories
+
+Automatically categorize files into:
+
+- Documents.
+- Spreadsheets.
+- Presentations.
+- PDFs.
+- Images.
+- Videos.
+- Audio.
+- Archives.
+- Other.
+
+Use MIME types and file extensions with sensible fallback behavior.
+
+---
+
+# 7. WORD DOCUMENT EDITOR
+
+Create a genuine Word-compatible document editor.
+
+## Supported formats
+
+- DOCX.
+- DOC where supported by the selected engine.
+- RTF.
+- TXT.
+- ODT where supported.
+
+## Document operations
+
+- Create document.
+- Open document.
+- Edit document.
+- Save document.
+- Save As.
+- Rename.
+- Export to PDF.
+
+## Formatting toolbar
+
+Provide:
+
+- Font family.
+- Font size.
+- Bold.
+- Italic.
+- Underline.
+- Strikethrough.
+- Font color.
+- Text highlighting.
+- Text alignment.
+- Line spacing.
+- Paragraph spacing.
+- Indentation.
+- Bulleted lists.
+- Numbered lists.
+- Headings.
+- Page margins.
+- Page orientation.
+
+## Advanced formatting
+
+Support through the selected office engine:
+
+- Tables.
+- Table borders.
+- Cell colors.
+- Images.
+- Image resizing.
+- Image alignment.
+- Headers.
+- Footers.
+- Page numbers.
+- Page breaks.
+- Hyperlinks.
+- Footnotes where supported.
+- Find and replace.
+
+## Formatting preservation
+
+Preserve supported original formatting:
+
+- Fonts.
+- Font sizes.
+- Font colors.
+- Paragraph alignment.
+- Line spacing.
+- Tables.
+- Borders.
+- Images.
+- Page layouts.
+- Headers and footers.
+- Lists and numbering.
+
+Do not create a fake DOCX editor that extracts plain text and reconstructs the document from scratch.
+
+Use a genuine office editing engine such as ONLYOFFICE or Collabora where its Android integration, licensing and capabilities are appropriate.
+
+If a commercial license is necessary, document it clearly.
+
+---
+
+# 8. EXCEL SPREADSHEET EDITOR
+
+Create a professional spreadsheet editor.
+
+## Supported formats
+
+- XLSX.
+- XLS where supported.
+- CSV.
+
+## Spreadsheet interface
+
+Implement:
+
+- Spreadsheet grid.
+- Row numbers.
+- Column letters.
+- Cell selection.
+- Formula bar.
+- Cell editing.
+- Multiple worksheets.
+- Add worksheet.
+- Delete worksheet.
+- Rename worksheet.
+- Sheet navigation.
+
+## Cell formatting
+
+Support:
+
+- Font family.
+- Font size.
+- Bold.
+- Italic.
+- Underline.
+- Font color.
+- Background color.
+- Borders.
+- Alignment.
+- Number formatting.
+- Currency formatting.
+- Percentage formatting.
+- Date formatting.
+- Merge cells.
+- Unmerge cells.
+- Wrap text.
+
+## Formula support
+
+Use a genuine spreadsheet calculation engine.
+
+Support commonly used formulas:
+
+- SUM.
+- AVERAGE.
+- COUNT.
+- COUNTA.
+- MAX.
+- MIN.
+- IF.
+- SUMIF.
+- COUNTIF.
+- VLOOKUP.
+- XLOOKUP.
+- CONCAT.
+- LEFT.
+- RIGHT.
+- TODAY.
+
+## Advanced features
+
+- Sort data.
+- Filter data.
+- Freeze panes.
+- Adjust column width.
+- Adjust row height.
+- Insert rows.
+- Delete rows.
+- Insert columns.
+- Delete columns.
+- Conditional formatting where supported.
+- Charts and graphs.
+- Data validation where supported.
+
+Preserve:
+- Cell formatting.
+- Formulas.
+- Worksheets.
+- Row and column structures.
+- Merged cells.
+- Tables.
+- Charts.
+- Supported workbook properties.
+
+Do not implement formulas through simplistic text manipulation.
+
+---
+
+# 9. POWERPOINT PRESENTATION EDITOR
+
+Create a genuine presentation editing experience.
+
+## Supported formats
+
+- PPTX.
+- PPT where supported by the selected engine.
+
+## Features
+
+- Create presentations.
+- Open existing presentations.
+- Add slides.
+- Edit slides.
+- Duplicate slides.
+- Delete slides.
+- Reorder slides.
+- Slide thumbnails.
+- Add text.
+- Format text.
+- Add images.
+- Resize images.
+- Add shapes.
+- Add tables.
+- Add charts.
+- Change slide backgrounds.
+- Apply themes.
+- Add speaker notes where supported.
+- Preview presentation.
+- Run slideshow.
+- Export to PDF.
+
+## Formatting preservation
+
+Preserve supported:
+- Slide dimensions.
+- Fonts.
+- Font sizes.
+- Colors.
+- Text positions.
+- Images.
+- Shapes.
+- Tables.
+- Charts.
+- Backgrounds.
+- Slide layouts.
+- Animations and transitions.
+
+Do not build a superficial slide editor that cannot save actual PPTX documents.
+
+Use a compatible office editing engine.
+
+---
+
+# 10. ADVANCED PDF TOOLKIT
+
+Create a dedicated PDF workspace.
+
+## PDF reader
+
+Implement:
+
+- Open PDF.
+- Page navigation.
+- Zoom in and out.
+- Fit to width.
+- Fit to page.
+- Search text.
+- Page thumbnails.
+- Bookmarks.
+- Reading history.
+- Dark reading mode where practical.
+
+## PDF annotation
+
+Implement:
+
+- Highlight.
+- Underline.
+- Strikethrough.
+- Text comments.
+- Freehand drawing.
+- Text annotations.
+- Signature insertion.
+- Page rotation.
+- Page reordering.
+- Page deletion.
+- Page extraction.
+
+## PDF management tools
+
+Provide:
+
+1. Merge PDFs.
+2. Split PDFs.
+3. Compress PDFs.
+4. Convert images to PDF.
+5. Extract images where supported.
+6. Add watermarks.
+7. Add page numbers.
+8. Password protection.
+9. Scan documents.
+10. OCR text extraction.
+11. PDF to DOCX.
+12. PDF to XLSX where practical.
+13. PDF to PPTX where practical.
+
+## PDF compression
+
+Provide compression options:
+
+- Low compression.
+- Balanced compression.
+- High compression.
+- Custom target size.
+
+Display:
+- Original file size.
+- Compressed file size.
+- Size reduction.
+- Compression percentage.
+
+Never promise an exact target size if it cannot be achieved without damaging the document.
+
+## PDF conversion
+
+Analyze:
+- Text.
+- Images.
+- Tables.
+- Columns.
+- Fonts.
+- Borders.
+- Colors.
+- Alignment.
+- Paragraph spacing.
+- Page layouts.
+
+Preserve document structure as much as technically possible.
+
+If the conversion changes formatting, provide a warning and allow users to preview the output before saving.
+
+---
+
+# 11. UNIVERSAL FILE VIEWER
+
+Create a universal file-opening system.
+
+Support appropriate viewers for:
+
+- PDF.
+- DOCX.
+- DOC.
+- XLSX.
+- XLS.
+- PPTX.
+- PPT.
+- TXT.
+- CSV.
+- RTF.
+- JPG.
+- JPEG.
+- PNG.
+- WEBP.
+- SVG where supported.
+- MP3.
+- WAV.
+- MP4.
+- ZIP.
+- Other supported archive formats.
+
+Provide:
+
+- File preview.
+- Full-screen viewing.
+- Zoom where appropriate.
+- File information.
+- Share option.
+- Open with another application.
+- Print or export where supported.
+
+For unsupported or corrupted files, show a helpful error screen.
+
+Do not crash when an unsupported file is opened.
+
+---
+
+# 12. AI DOCUMENT ASSISTANT
+
+Integrate Google Gemini for intelligent document productivity.
+
+Create a dedicated AI assistant accessible from the document viewer.
+
+## AI features
+
+- Summarize document.
+- Explain difficult paragraphs.
+- Generate key points.
+- Ask questions about documents.
+- Extract important dates.
+- Extract action items.
+- Generate abstracts.
+- Rewrite selected text.
+- Improve grammar.
+- Translate selected text.
+- Suggest spreadsheet formulas.
+- Generate presentation outlines.
+- Generate document summaries.
+
+## AI privacy
+
+AI features must be optional.
+
+Never upload document content automatically.
+
+Ask for user consent before sending content to an external AI service.
+
+Protect API credentials.
+
+Never hardcode secret API keys in publicly distributed Android source code.
+
+Use a secure backend or an appropriate secure key-management architecture.
+
+Implement:
+- Loading indicators.
+- Error handling.
+- Network failure handling.
+- Rate-limit handling.
+- Model availability handling.
+
+Keep basic file management and supported editing available offline.
+
+---
+
+# 13. DOCUMENT SCANNER AND OCR
+
+Create an integrated document scanning module.
+
+Use a suitable Android-compatible scanning SDK or document capture solution.
+
+Features:
+
+- Capture document images.
+- Detect document boundaries where supported.
+- Crop.
+- Rotate.
+- Perspective correction.
+- Brightness adjustment.
+- Contrast adjustment.
+- Grayscale.
+- Multi-page scanning.
+- Generate PDF.
+- OCR text extraction.
+- Searchable PDF generation where supported.
+
+Allow users to preview scanned pages before saving.
+
+Save documents to a user-selected folder.
+
+---
+
+# 14. SECURE FILE VAULT
+
+Create a private storage area.
+
+Features:
+
+- PIN protection.
+- Biometric authentication.
+- Hide selected files from normal browsing.
+- Secure file access.
+- Automatic locking.
+- Change PIN.
+- Recovery guidance.
+
+Security requirements:
+
+- Use Android Keystore.
+- Use authenticated encryption.
+- Do not store passwords in plain text.
+- Do not rely on renamed extensions as security.
+- Do not expose vault content in application logs.
+- Prevent unauthorized access to protected files.
+
+---
+
+# 15. CLOUD STORAGE INTEGRATION
+
+Create an optional cloud workspace.
+
+Potential integrations:
+
+- Google Drive.
+- Microsoft OneDrive.
+- Dropbox.
+- Firebase Storage.
+
+Features:
+
+- Connect accounts using supported OAuth flows.
+- Browse cloud documents.
+- Upload files.
+- Download files.
+- Backup selected files.
+- Synchronize selected folders.
+- Display sync status.
+- Handle synchronization conflicts.
+- Manage offline copies where supported.
+
+Do not automatically upload all device files.
+
+Keep local and cloud files clearly distinguishable.
+
+---
+
+# 16. SMART PRODUCTIVITY FEATURES
+
+Implement the following additional features.
+
+## Duplicate File Finder
+
+- Identify duplicate files.
+- Use file hashes.
+- Display duplicate groups.
+- Display file sizes.
+- Allow users to review before deleting.
+
+## Large File Analyzer
+
+- Identify large files.
+- Sort by size.
+- Display storage impact.
+- Allow users to review files before deleting.
+
+## Recent Activity
+
+Display:
+- Recently opened files.
+- Recently edited files.
+- Newly created files.
+- Shared files where tracked.
+
+## Document Workspaces
+
+Allow users to create custom workspaces:
+
+- College.
+- Projects.
+- Office.
+- Personal.
+- Finance.
+- Custom collections.
+
+Users should be able to group files without moving the original files.
+
+## Quick Actions
+
+Provide file-specific quick actions:
+
+- Convert.
+- Compress.
+- Rename.
+- Move.
+- Copy.
+- Share.
+- Favorite.
+- View properties.
+
+## Document Recovery
+
+Implement document history and recovery using safe local snapshots or versioning supported by the office engine.
+
+Avoid overwriting the original document without a valid save operation.
+
+---
+
+# 17. UNIVERSAL SEARCH
+
+Create a powerful search experience.
+
+Search using:
+
+- Filename.
+- File extension.
+- File category.
+- Folder.
+- File size.
+- Modified date.
+- Document content where supported.
+
+Implement local text indexing for supported documents.
+
+Display:
+
+- File icon.
+- Filename.
+- Location.
+- Modified date.
+- File type.
+- Matching text preview.
+
+Respect file permissions and privacy restrictions.
+
+---
+
+# 18. SETTINGS AND PERSONALIZATION
+
+Create a complete settings section.
+
+Include:
+
+- Light theme.
+- Dark theme.
+- System theme.
+- Default opening application.
+- Default save location.
+- Grid/list preference.
+- Sorting preference.
+- Biometric security.
+- AI privacy settings.
+- Cloud accounts.
+- Backup settings.
+- Storage information.
+- App permissions.
+- Language settings.
+- About UniFiles.
+- Privacy policy.
+- Terms and conditions.
+- Feedback and support.
+
+Persist preferences using DataStore.
+
+---
+
+# 19. DATABASE ARCHITECTURE
+
+Use Room for application metadata.
+
+Create appropriate database entities.
+
+## FileMetadata
+
+- id.
+- fileName.
+- fileUri.
+- mimeType.
+- extension.
+- fileSize.
+- modifiedDate.
+- createdDate where available.
+- parentFolderUri.
+- isFavorite.
+- category.
+
+## RecentFile
+
+- id.
+- fileUri.
+- lastOpenedAt.
+
+## FavoriteFile
+
+- id.
+- fileUri.
+
+## Workspace
+
+- id.
+- workspaceName.
+- description.
+- createdAt.
+
+## WorkspaceFile
+
+- workspaceId.
+- fileUri.
+
+## ActivityLog
+
+- id.
+- fileUri.
+- activityType.
+- timestamp.
+
+## SearchIndex
+
+- id.
+- fileUri.
+- extractedText.
+- indexedAt.
+
+Use:
+- Proper indexes.
+- Foreign keys where appropriate.
+- Database migrations.
+- Data validation.
+- Efficient queries.
+
+Do not store duplicate copies of all device files in Room.
+
+Use document URIs and metadata appropriately.
+
+---
+
+# 20. APPLICATION ARCHITECTURE
+
+Follow Clean Architecture and MVVM.
+
+Suggested structure:
+
+app/
+
+core/
+- navigation/
+- theme/
+- common/
+- permissions/
+- security/
+- database/
+- storage/
+
+data/
+- local/
+- remote/
+- repositories/
+- models/
+
+domain/
+- entities/
+- usecases/
+- repositories/
+
+features/
+- dashboard/
+- explorer/
+- search/
+- documents/
+- wordeditor/
+- spreadsheet/
+- presentation/
+- pdf/
+- scanner/
+- aiassistant/
+- vault/
+- cloud/
+- favorites/
+- recent/
+- settings/
+
+integrations/
+- office/
+- pdf/
+- gemini/
+- cloud/
+
+Use ViewModels, Kotlin Coroutines and Flow.
+
+Keep UI, business logic and data operations separate.
+
+Do not put the entire application inside MainActivity.
+
+Create reusable UI components.
+
+Use interfaces for third-party engine integrations.
+
+Implement proper error states and loading states.
+
+---
+
+# 21. ANDROID PERMISSIONS AND STORAGE
+
+Implement correct Android storage management.
+
+Use:
+- Storage Access Framework.
+- ACTION_OPEN_DOCUMENT.
+- ACTION_CREATE_DOCUMENT.
+- ACTION_OPEN_DOCUMENT_TREE where appropriate.
+- Persistable URI permissions where supported.
+- Android MediaStore for suitable media operations.
+
+Request permissions only when necessary.
+
+Handle:
+- Permission denied.
+- Permission revoked.
+- Unavailable folders.
+- Read-only documents.
+- Invalid URIs.
+- Files moved externally.
+- Files deleted externally.
+- Insufficient storage.
+
+Do not request MANAGE_EXTERNAL_STORAGE unless genuinely necessary and justified by Android and Google Play policies.
+
+---
+
+# 22. SECURITY AND PRIVACY
+
+Implement:
+
+- Secure local storage.
+- Safe URI handling.
+- Input validation.
+- Safe archive extraction.
+- ZIP path traversal protection.
+- Secure network communication.
+- Secure API key management.
+- Biometric authentication.
+- Privacy-aware logging.
+- Proper error handling.
+
+Never expose private document content in application logs.
+
+Clearly explain external data processing to users.
+
+---
+
+# 23. PERFORMANCE OPTIMIZATION
+
+Optimize for real Android smartphones.
+
+Implement:
+
+- Lazy loading.
+- Background scanning.
+- Efficient thumbnails.
+- Pagination for large folders.
+- Memory-efficient PDF rendering.
+- Efficient database operations.
+- Coroutine cancellation.
+- Thumbnail caching.
+- Background processing.
+- Lifecycle-aware state management.
+
+Do not block the main thread.
+
+Do not load huge documents entirely into memory when streaming or incremental processing is possible.
+
+Provide progress indicators for long-running tasks.
+
+Prevent crashes caused by large files.
+
+---
+
+# 24. TESTING AND QUALITY ASSURANCE
+
+Create unit tests and Android UI tests.
+
+Test the following.
+
+## File management
+
+- Application startup.
+- Folder browsing.
+- File creation.
+- File renaming.
+- File copying.
+- File moving.
+- File deletion.
+- File sharing.
+- File searching.
+- Favorites.
+- Permission handling.
+
+## Document editing
+
+- DOCX opening.
+- DOCX editing.
+- DOCX saving.
+- XLSX opening.
+- XLSX formula calculation.
+- XLSX saving.
+- PPTX opening.
+- PPTX editing.
+- PPTX saving.
+- Formatting preservation.
+
+## PDF
+
+- PDF opening.
+- PDF searching.
+- PDF annotation.
+- PDF merging.
+- PDF splitting.
+- PDF compression.
+- PDF conversion.
+- PDF saving.
+
+## Other tests
+
+- Offline operation.
+- Theme switching.
+- Vault authentication.
+- Cloud connection failure.
+- AI API failure.
+- Large file handling.
+- Corrupted file handling.
+- Small-screen layout.
+- Landscape layout.
+
+Create realistic test documents containing:
+
+- Different fonts.
+- Multiple font sizes.
+- Tables.
+- Images.
+- Borders.
+- Headers.
+- Footers.
+- Spreadsheet formulas.
+- Multiple worksheets.
+- Charts.
+- Multiple presentation slides.
+- Complex PDF layouts.
+
+Compare source and saved documents to verify supported formatting preservation.
+
+Do not report a feature as completed unless it has been implemented and tested.
+
+---
+
+# 25. DEVELOPMENT PHASES
+
+Implement the project progressively.
+
+Do not attempt to generate the entire application in one uncontrolled generation step.
+
+## PHASE 1 – Foundation
+
+- Project configuration.
+- Native Android architecture.
+- Application branding.
+- Theme.
+- Splash screen.
+- Navigation.
+- Dashboard.
+- Permission management.
+
+## PHASE 2 – File Explorer
+
+- Internal storage browsing.
+- Folder management.
+- File operations.
+- Search.
+- Sorting.
+- Favorites.
+- Recent files.
+- File properties.
+
+## PHASE 3 – Universal Viewer
+
+- PDF viewer.
+- Word viewer.
+- Excel viewer.
+- PowerPoint viewer.
+- Image viewer.
+- Video and audio viewer.
+- Text viewer.
+
+## PHASE 4 – Office Editing
+
+- Word editor integration.
+- Spreadsheet engine integration.
+- Presentation editor integration.
+- Save and export operations.
+- Formatting verification.
+
+## PHASE 5 – PDF Toolkit
+
+- PDF annotation.
+- PDF merge.
+- PDF split.
+- PDF compression.
+- PDF conversion.
+- PDF signing.
+- Page management.
+
+## PHASE 6 – Smart Features
+
+- AI document assistant.
+- OCR.
+- Document scanner.
+- Smart search.
+- Duplicate finder.
+- Large file analyzer.
+
+## PHASE 7 – Security and Cloud
+
+- Secure vault.
+- Biometric authentication.
+- Cloud accounts.
+- Backup.
+- Synchronization.
+
+## PHASE 8 – Final Testing
+
+- Full application testing.
+- Error correction.
+- Performance optimization.
+- UI quality audit.
+- Android build generation.
+
+After every phase, compile and test the application before continuing.
+
+---
+
+# 26. DEVELOPMENT RULES
+
+Follow these rules throughout development.
+
+1. Analyze requirements before coding.
+2. Create architecture before implementing modules.
+3. Preserve existing working functionality.
+4. Do not unnecessarily rewrite working code.
+5. Do not remove implemented features.
+6. Do not replace actual functionality with mock data.
+7. Do not create fake editing engines.
+8. Do not leave buttons without functionality.
+9. Do not silently skip difficult requirements.
+10. Handle all runtime errors.
+11. Handle all build errors.
+12. Verify third-party SDK compatibility.
+13. Verify SDK licenses.
+14. Maintain consistent branding.
+15. Test actual file operations.
+16. Test document saving and reopening.
+17. Keep the application modular.
+18. Optimize performance.
+19. Document incomplete features honestly.
+20. Prioritize reliability over the number of generated screens.
+
+If an SDK is unavailable, identify the dependency and implement a documented integration boundary.
+
+Do not claim unsupported features are complete.
+
+---
+
+# 27. FINAL BUILD AND DELIVERABLES
+
+Generate a complete Android Studio-compatible project.
+
+Deliver:
+
+- Kotlin source code.
+- Jetpack Compose UI.
+- Gradle configuration.
+- AndroidManifest.xml.
+- Room database implementation.
+- Navigation.
+- Theme resources.
+- Application icon.
+- Splash screen.
+- All feature modules.
+- Third-party integrations.
+- Unit tests.
+- UI tests.
+- README.
+- Setup instructions.
+- Dependency documentation.
+- License documentation.
+
+## Build configuration
+
+Application name: UniFiles.
+
+Package name: com.unifiles.mobile.
+
+Minimum Android version: Android 8.0 or a higher justified version.
+
+Target SDK: Latest stable version supported by the build environment.
+
+Use proper application versioning.
+
+Generate:
+
+1. Debug APK.
+2. Release APK where supported.
+3. Android App Bundle (.aab).
+
+Verify that the generated build installs and launches.
+
+Document any signing configuration needed for a release build.
+
+---
+
+# 28. FINAL PRODUCT ACCEPTANCE CRITERIA
+
+The application will be considered functionally complete only when users can successfully perform the following workflows.
+
+### Workflow 1 – File management
+
+Open UniFiles, browse accessible device storage, create a folder, move a document, rename it, search for it and share it.
+
+### Workflow 2 – Word document
+
+Create a DOCX document, add formatted text, insert a table, save it, close it and reopen it with formatting preserved.
+
+### Workflow 3 – Excel spreadsheet
+
+Create an XLSX spreadsheet, enter data, use formulas, format cells, create a chart, save and reopen it.
+
+### Workflow 4 – PowerPoint
+
+Create a PPTX presentation, add slides, text, images and shapes, save it and reopen it.
+
+### Workflow 5 – PDF
+
+Open a PDF, highlight text, add a signature, reorder pages, save it and share it.
+
+### Workflow 6 – Conversion
+
+Convert supported documents into other formats, preview the result, validate output and save it.
+
+### Workflow 7 – AI assistant
+
+Select a document, explicitly authorize AI processing, generate a summary and ask questions about its content.
+
+### Workflow 8 – Secure vault
+
+Protect a selected document, authenticate and retrieve it securely.
+
+### Workflow 9 – Offline mode
+
+Disable internet access and verify that local file browsing and supported local editing continue working.
+
+### Workflow 10 – Application reliability
+
+Verify that the app handles large files, invalid documents, revoked permissions and unexpected errors without crashing.
+
+---
+
+# 29. FINAL INSTRUCTION
+
+Build **UniFiles – One App. Every File.** as a genuine, professional Android productivity suite.
+
+The application must not look like an ordinary AI-generated app.
+
+It must have:
+- A distinctive brand identity.
+- An exceptional dashboard.
+- A premium file explorer.
+- Genuine Office editing capabilities.
+- A powerful PDF toolkit.
+- A universal document viewer.
+- Intelligent productivity features.
+- Strong security.
+- A reliable native Android architecture.
+
+First establish the project architecture and build a fully functional foundation.
+
+Then implement each development phase in order.
+
+After every phase, compile, test, inspect the interface, fix errors and preserve all working features.
+
+Do not sacrifice document compatibility for visual appearance.
+
+Do not sacrifice usability for unnecessary animations.
+
+Do not sacrifice security for convenience.
+
+**The final objective is to deliver a polished, maintainable and commercially presentable Android application that brings file management, document creation, Office editing and PDF productivity together in one unified workspace.**
+
+Begin by inspecting the available development environment, confirming native Android project capabilities and establishing the complete UniFiles project structure. Then start implementation.
